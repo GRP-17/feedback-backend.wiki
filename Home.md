@@ -1,9 +1,9 @@
 # Our Group
-| Member | Role | Email |
+| Member | Role(s) | Email |
 | --- | --- | --- |
-| Ben O'Rourke | Leader, Backend Lead | psybo1@nottingham.ac.uk |
-| Ram Raja | Administrator | psyrr1@nottingham.ac.uk |
-| George Hurst | Frontend Lead | psygh3@nottingham.ac.uk |
-| Song Zhang | Git Master | psysz4@nottingham.ac.uk |
-| Chengyun Lu | Testing Lead | psycl3@nottingham.ac.uk |
-| Cecilia Yang Fan | Frontend Developer | psyyf3@nottingham.ac.uk |
+| Ben O'Rourke | Team Leader / Back-End Lead | psybo1@nottingham.ac.uk |
+| Ram Raja | Team Administrator / Back-End Developer | psyrr1@nottingham.ac.uk |
+| George Hurst | Front-End Lead | psygh3@nottingham.ac.uk |
+| Song Zhang | Git Master / Front-End Developer | psysz4@nottingham.ac.uk |
+| Chengyun Lu | Testing Lead / Back-End Developer | psycl3@nottingham.ac.uk |
+| Cecilia Yang Fan | Front-End Developer | psyyf3@nottingham.ac.uk |
