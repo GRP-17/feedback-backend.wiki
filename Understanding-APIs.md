@@ -10,6 +10,12 @@
     "feedback":{
         "href":"https://feedback-analysis-grp-app.herokuapp.com/feedback"
     },
+    "feedback_stats":{
+        "href":"https://feedback-analysis-grp-app.herokuapp.com/feedback/stats"
+    },
+    "feedback_paged":{
+        "href":"https://feedback-analysis-grp-app.herokuapp.com/feedback/paged"
+    },
     "feedback_count":{
         "href":"https://feedback-analysis-grp-app.herokuapp.com/feedback/count"
     },
@@ -35,10 +41,10 @@
 ```
 
 
-## Dashboard Controller
+## Find All Dashboards
 `/dashboard`
 
-* Usage: construct a dashboard to display feedbacks and their attributes
+* Usage: construct a dashboard to display feedback and their attributes
 * Method: Get
 * Request fields:
 
@@ -232,14 +238,14 @@ id|String| |True|the id of the feedback to be deleted
 ## Get Counts
 `/feedback/count`
 
-* Usage: get the number of feedbacks
+* Usage: get the number of feedback
 * Method: Get
 * Response body:
 ```
 {"count":24}
 ```
 
-* Possible erroe:
+* Possible error:
    * Code 204, unable to serialize feedback count
 
 
@@ -247,7 +253,7 @@ id|String| |True|the id of the feedback to be deleted
 `/feedback/sentiments/count`
 
 * Usage: get the number of sentiments separately
-* MEthod: Get
+* Method: Get
 * Response body:
 
 ```
@@ -276,7 +282,7 @@ id|String| |True|the id of the feedback to be deleted
 ## Get Average Rating
 `/feedback/rating/average`
 
-* Usage: get the average star rating of feedbacks
+* Usage: get the average star rating of feedback
 * Method: Get
 * Response body:
 
