@@ -42,29 +42,24 @@
 
 
 ## Find All Dashboards
-`/dashboard`
+`/dashboards`
 
-* Usage: construct a dashboard to display feedback and their attributes
+* Usage: List all dashboards
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-endpoint|String[]|feedback,feedback_count,feedback_rating_average,feedback_rating_count,feedback_sentiment_count,feedback_rating_negative,feedback_common_phrases|False|endpoints displayed in the dashboard
-
 * Response body:
 
 ```
 {
-    "feedback":Array[24],
-    "feedback_rating_average":4.5,
-    "feedback_rating_negative":Object{...},
-    "endpoints_found":Array[7],
-    "endpoints_not_found":Array[0],
-    "feedback_common_phrases":Object{...},
-    "feedback_rating_count":Object{...},
-    "feedback_sentiment_count":Object{...},
-    "feedback_count":24
+    "dashboardList":[  
+         {  
+            "id":"d8dbc176-8ba0-41a7-a777-3734af30f8ca",
+            "name":"MobileAppDashboard"
+         },
+         {  
+            "id":"e99f1a5e-5666-4f35-a08b-190aeeb2d0db",
+            "name":"AppDashboard"
+         }
+      ]
 }
 ```
 
@@ -72,10 +67,18 @@ endpoint|String[]|feedback,feedback_count,feedback_rating_average,feedback_ratin
    * Code 204, unable to serialize endpoints
 
 
-## Find All Feedbacks
+## Create A Dashboard
+`/dashboards/`
+
+* Usage: create a dashboard
+* Method: Post
+* Request Parameter:
+
+
+## Find All Feedback
 `/feedback/`
 
-* Usage: list all feedbacks
+* Usage: list all feedback
 * Method: Get
 * Response body:
 
