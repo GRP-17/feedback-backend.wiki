@@ -63,12 +63,14 @@
 
 * Usage: create a dashboard
 * Method: Post
-* Request fields:
+* Request body:
 
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-id|String| |True|the id of the dashboard
-name|String| |True|the name of the dashboard
+```
+{
+    "id":"...",
+    "name":"..."
+}
+```
 
 * Response body:
 
@@ -90,13 +92,18 @@ name|String| |True|the name of the dashboard
 
 * Usage: update a dashboard
 * Method: Put
-* Request fields:
+* URL parameter: 
 
 Parameter|Data Type|Default|Required|Description
 :-:|:-:|:-:|:-:|:-:
-id|String| |True|the id of the dashboard to update
-name|String| |True|the name of the dashboard to update
-dashboardId|String| |True|the original id of the dashboard
+dashboardId|String| |True|the id of the dashboard to update
+
+* Request body:
+
+{
+    "id":"...",
+    "name":"..."
+}
 
 * Response body:
 
@@ -116,7 +123,7 @@ dashboardId|String| |True|the original id of the dashboard
 
 * Usage: delete a dashboard
 * Method: Delete
-* Request fields:
+* URL parameter:
 
 Parameter|Data Type|Default|Required|Description
 :-:|:-:|:-:|:-:|:-:
@@ -137,11 +144,11 @@ id|String| |True|the id of the dashboard to delete
 
 * Usage: find a particular piece of feedback
 * Method: Get
-* Request fields:
+* URL parameter:
 
 Parameter|Data Type|Default|Required|Description
 :-:|:-:|:-:|:-:|:-:
-id|String| |True|the id of the feedback needed
+id|String| |True|the id of the feedback
 
 * Response body:
 
@@ -175,15 +182,15 @@ id|String| |True|the id of the feedback needed
 
 * Usage: create a new feedback
 * Method: Post
-* Request fields:
+* Request body:
 
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-id|String| |False|the id of the new feedback which can be generated automatically
-created|Date| |False| the time new feedback created
-rating|Integer| |True|the rating of the feedback
-text|String| |False|the comment in the feedback
-sentiment|String|NEUTRAL|False|the sentiment of the feedback
+```
+{
+    "dashboardId":"...",
+    "rating":"..."
+    "text":"..."
+}
+```
 
 * Response body:
 
@@ -205,16 +212,21 @@ sentiment|String|NEUTRAL|False|the sentiment of the feedback
 
 * Usage: update a feedback
 * Method: Put
-* Request fields:
+* URL parameter:
 
 Parameter|Data Type|Default|Required|Description
 :-:|:-:|:-:|:-:|:-:
-id|String| |False|the id of the new feedback which can be generated automatically
-created|Date| |False| the time new feedback created
-rating|Integer| |True|the rating of the feedback
-text|String| |False|the comment in the feedback
-sentiment|String|NEUTRAL|False|the sentiment of the feedback
-feedbackId|String| |True|the id of the feedback to update
+id|String| |True|the id of the feedback to update
+
+* Request body:
+
+```
+{
+    "dashboardId":"...",
+    "rating":"..."
+    "text":"..."
+}
+```
 
 * Response body:
 
@@ -234,7 +246,7 @@ feedbackId|String| |True|the id of the feedback to update
 
 * Usage: delete a feedback
 * Method: Delete
-* Request fields:
+* URL parameter:
 
 Parameter|Data Type|Default|Required|Description
 :-:|:-:|:-:|:-:|:-:
@@ -256,11 +268,8 @@ id|String| |True|the id of the feedback to be deleted
 
 * Usage: find all feedback of a dashboard
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String|none|False|the dashboard of feedback
+* Query string:
+`/feedback?dashboardId=...`
 
 * Response body:
 
@@ -312,13 +321,10 @@ feedbackList:[
 ## Get Feedback's status
 `/feedback/stats`
 
-* Usage: get feedback's overall status
+* Usage: get a dashboard's feedback's overall status
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/stats?dashboardId=...`
 
 * Response body:
 
@@ -344,13 +350,8 @@ dashboardId|String| |True|the dashboard of feedback
 
 * Usage: get paginated feedback
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
-page|int| |True|the page of feedback list
-pageSize|int| |True|the size of this page
+* Query string:
+`/feedback/paged?dashboardId=...&page=...&pageSize=...`
 
 * Response body:
 
@@ -390,11 +391,8 @@ pageSize|int| |True|the size of this page
 
 * Usage: count feedback
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/count?dashboardId=...`
 
 * Response body:
 
@@ -413,11 +411,8 @@ dashboardId|String| |True|the dashboard of feedback
 
 * Usage: get the number of sentiments separately
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/sentiments/count?dashboardId=...`
 
 * Response body:
 
@@ -434,11 +429,8 @@ dashboardId|String| |True|the dashboard of feedback
 
 * Usage: get numbers of star ratings
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/rating/count?dashboardId=...`
 
 * Response body:
 
@@ -455,11 +447,8 @@ dashboardId|String| |True|the dashboard of feedback
 
 * Usage: get the average star rating of feedbacks
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/rating/average?dashboardId=...`
 
 * Response body:
 
@@ -476,11 +465,8 @@ dashboardId|String| |True|the dashboard of feedback
 
 * Usage: get number of negative ratings per day
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/rating/negativeperday?dashboardId=...`
 
 * Reponse body:
 
@@ -512,11 +498,8 @@ dashboardId|String| |True|the dashboard of feedback
 
 * Usage: get common phrases of feedbacks
 * Method: Get
-* Request fields:
-
-Parameter|Data Type|Default|Required|Description
-:-:|:-:|:-:|:-:|:-:
-dashboardId|String| |True|the dashboard of feedback
+* Query string:
+`/feedback/commonphrases?dashboardId=...`
 
 * Response body:
 
