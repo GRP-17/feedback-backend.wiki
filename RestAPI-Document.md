@@ -100,10 +100,12 @@ dashboardId|String| |True|the id of the dashboard to update
 
 * Request body:
 
+```
 {
     "id":"...",
     "name":"..."
 }
+```
 
 * Response body:
 
