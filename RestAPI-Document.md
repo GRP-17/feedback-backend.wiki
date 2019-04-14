@@ -273,6 +273,9 @@ id|String| |True|the id of the feedback to be deleted
 * Query string:
 `/feedback?dashboardId=...`
 
+* Optional query string:
+`/feedback?dashboardId=...&query=...&since=...&sentiment=...`
+
 * Response body:
 
 ```
@@ -328,6 +331,9 @@ feedbackList:[
 * Query string:
 `/feedback/stats?dashboardId=...`
 
+* Optional query string:
+`/feedback/stats?dashboardId=...&query=...&since=...&sentiment=...`
+
 * Response body:
 
 ```
@@ -354,6 +360,9 @@ feedbackList:[
 * Method: Get
 * Query string:
 `/feedback/paged?dashboardId=...&page=...&pageSize=...`
+
+* Optional query string:
+`/feedback/paged?dashboardId=...&page=...&pageSize=...&query=...&since=...&sentiment=...`
 
 * Response body:
 
@@ -396,6 +405,9 @@ feedbackList:[
 * Query string:
 `/feedback/count?dashboardId=...`
 
+* Optional query string:
+`/feedback/count?dashboardId=...&query=...&since=...&sentiment=...`
+
 * Response body:
 
 ```
@@ -416,6 +428,9 @@ feedbackList:[
 * Query string:
 `/feedback/sentiments/count?dashboardId=...`
 
+* Optional query string:
+`/feedback/sentiments/count?dashboardId=...&query=...&since=...&sentiment=...`
+
 * Response body:
 
 ```
@@ -433,6 +448,9 @@ feedbackList:[
 * Method: Get
 * Query string:
 `/feedback/rating/count?dashboardId=...`
+
+* Optional query string:
+`/feedback/rating/count?dashboardId=...&query=...&since=...&sentiment=...`
 
 * Response body:
 
@@ -452,6 +470,9 @@ feedbackList:[
 * Query string:
 `/feedback/rating/average?dashboardId=...`
 
+* Optional query string:
+`/feedback/rating/average?dashboardId=...&query=...&since=...&sentiment=...`
+
 * Response body:
 
 ```
@@ -469,6 +490,9 @@ feedbackList:[
 * Method: Get
 * Query string:
 `/feedback/rating/negativeperday?dashboardId=...`
+
+* Optional query string:
+`/feedback/rating/negativeperday?dashboardId=...&query=...&since=...&sentiment=...`
 
 * Reponse body:
 
@@ -502,6 +526,9 @@ feedbackList:[
 * Method: Get
 * Query string:
 `/feedback/commonphrases?dashboardId=...`
+
+* Optional query string:
+`/feedback/rating/average?dashboardId=...&query=...&since=...&sentiment=...`
 
 * Response body:
 
