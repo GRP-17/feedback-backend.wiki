@@ -220,6 +220,9 @@ Parameter|Data Type|Default|Required|Description
 :-:|:-:|:-:|:-:|:-:
 id|String| |True|the id of the feedback to update
 
+* Optional query string:
+`/feedback/{id}?dashboardId=...&rating=...&text=...&pinned=...`
+
 * Request body:
 
 ```
