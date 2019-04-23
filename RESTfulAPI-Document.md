@@ -1073,3 +1073,28 @@
   - Code 400, the reference to store the dashboard could not be found
   - Code 412, the body of the request is not as expected
 
+## Delete One Label
+
+- `DELETE /labels/{id}`
+
+- Usage: delete a specific label
+
+- URL parameter:
+
+  - `id`: the ID of the label
+
+- Example cURL request:
+
+  ```bash
+  curl --request DELETE \
+    --url https://feedback-analysis-grp-app.herokuapp.com/labels/99d6431b-aa46-4079-aaab-7c0ba0531497
+  ```
+
+- Example response body:
+
+  ```json
+  
+  ```
+
+- Possible error:
+  - Code 404, could not find the label of the id
