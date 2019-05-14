@@ -7,3 +7,6 @@
 | Song Zhang | Git Master / Front-End Developer | psysz4@nottingham.ac.uk |
 | Chengyun Lu | Testing Lead / Back-End Developer | psycl3@nottingham.ac.uk |
 | Cecilia Yang Fan | Front-End Developer | psyyf3@nottingham.ac.uk |
+
+# Additional Information
+For any information, cite the following: https://drive.google.com/file/d/17yByxnY16siJlCuh0ghhaaALpeEsluFE/view?usp=sharing
